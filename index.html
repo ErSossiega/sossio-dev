@@ -5,76 +5,94 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sossio, sviluppatore</title>
   <meta name="description" content="Il sito di Sossio: Gamory, VanzaKart e altri progetti nati intorno ai videogiochi.">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ff6a13'/><text x='16' y='24' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='24' fill='%23191512'>s</text></svg>">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f3cb52'/><text x='16' y='24' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='24' fill='%23191512'>s</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
+  <header class="top">
     <nav class="wrap" aria-label="Principale">
       <span class="brand">sossio.dev</span>
       <a href="#progetti">Progetti</a>
       <a href="#chi-sono">Chi sono</a>
       <a href="#contatti">Contatti</a>
     </nav>
-    <div class="wrap intro">
-      <h1>Ciao, sono Sossio.</h1>
-      <p>Costruisco un passaporto per chi gioca, coordino una mod di Mario Kart Wii e tengo un diario dei miei errori in C++.</p>
-    </div>
   </header>
 
   <main class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Ciao, sono Sossio.</h1>
+        <p>Costruisco un passaporto per chi gioca, coordino una mod di Mario Kart Wii e tengo un diario dei miei errori in C++.</p>
+        <div class="buttons">
+          <a class="button main" href="#progetti">Guarda i progetti</a>
+          <a class="button" href="https://github.com/ErSossiega">GitHub</a>
+        </div>
+      </div>
+      <div class="stack" aria-hidden="true">
+        <div class="pass back cyan"></div>
+        <div class="pass back pink"></div>
+        <div class="pass front">
+          <p class="brand site">sossio.dev</p>
+          <p class="name">Sossio</p>
+          <p class="handle">@ErSossiega</p>
+          <p class="bio">In corso: imparare il C++ dentro Mario Kart Wii.</p>
+          <ul class="tags"><li>TypeScript</li><li>C++</li><li>Mario Kart Wii</li></ul>
+        </div>
+      </div>
+    </div>
+
     <section id="progetti" aria-labelledby="t-progetti">
       <h2 id="t-progetti">Progetti</h2>
-
-      <article class="project">
-        <img src="img/gamory.png" width="1920" height="1200" alt="La pagina iniziale di Gamory, con tre tessere giocatore sovrapposte">
-        <div>
+      <div class="grid">
+        <article class="card">
+          <span class="sticker">TypeScript</span>
           <h3>Gamory</h3>
-          <p>Il passaporto di chi gioca. Raccogli i tuoi giochi, segni quelli finiti e condividi la tua tessera. Se carichi un salvataggio, Gamory ci legge dentro vite, livelli e monete.</p>
-          <p class="meta">TypeScript. Oltre 180.000 giochi in catalogo.</p>
+          <p>Il passaporto di chi gioca. Raccogli i tuoi giochi da un catalogo di oltre 180.000, segni quelli finiti e condividi la tua tessera. Se carichi un salvataggio, Gamory ci legge dentro vite, livelli e monete.</p>
           <a class="go" href="https://gamory.sossio.dev">Apri Gamory</a>
-        </div>
-      </article>
+          <img src="img/gamory.png" width="1920" height="1200" alt="La pagina iniziale di Gamory, con tre tessere giocatore sovrapposte">
+        </article>
 
-      <article class="project">
-        <img src="img/vanzakart.png" width="1920" height="1200" alt="La pagina iniziale di VanzaKart, con il logo ad anello arcobaleno">
-        <div>
+        <article class="card cyan">
+          <span class="sticker">C++, motore Pulsar</span>
           <h3>VanzaKart</h3>
           <p>Una mod di Mario Kart Wii per l’emulatore Dolphin, con centinaia di piste create dalla community e un launcher che pensa all’installazione. Io guido il progetto e coordino <a href="https://vwfc.vanzakart.net/team">il team</a>.</p>
-          <p class="meta">C++, sul motore Pulsar.</p>
           <a class="go" href="https://vwfc.vanzakart.net">Vai a VanzaKart</a>
-        </div>
-      </article>
+          <img src="img/vanzakart.png" width="1920" height="1200" alt="La pagina iniziale di VanzaKart, con il logo ad anello arcobaleno">
+        </article>
 
-      <article class="project text-only">
-        <blockquote>
-          <p>Gli errori valgono più del codice che funziona.</p>
-          <footer>dal <a href="https://github.com/ErSossiega/PulladiumTest/blob/main/DIARIO.md">diario</a></footer>
-        </blockquote>
-        <div>
-          <h3>Esperimenti su Pulladium</h3>
-          <p>La mia palestra di C++: una versione modificata di Pulladium, motore per mod di Mario Kart Wii. Ci ho aggiunto un indicatore di carica del mini-turbo e un randomizer di oggetti, annotando quello che sbagliavo.</p>
-          <p class="meta">C++. Codice pubblico.</p>
-          <a class="go" href="https://github.com/ErSossiega/PulladiumTest">Leggi il codice</a>
-        </div>
-      </article>
+        <article class="card wide pink">
+          <blockquote>
+            <p>Gli errori valgono più del codice che funziona.</p>
+            <footer>dal <a href="https://github.com/ErSossiega/PulladiumTest/blob/main/DIARIO.md">diario</a></footer>
+          </blockquote>
+          <div>
+            <span class="sticker">C++, codice pubblico</span>
+            <h3>Esperimenti su Pulladium</h3>
+            <p>La mia palestra di C++: una versione modificata di Pulladium, motore per mod di Mario Kart Wii. Ci ho aggiunto un indicatore di carica del mini-turbo e un randomizer di oggetti, annotando quello che sbagliavo.</p>
+            <a class="go" href="https://github.com/ErSossiega/PulladiumTest">Leggi il codice</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="chi-sono" class="split" aria-labelledby="t-chi">
+    <section id="chi-sono" class="about" aria-labelledby="t-chi">
       <h2 id="t-chi">Chi sono</h2>
-      <div class="prose">
+      <div>
         <p>Quasi tutto quello che faccio gira intorno ai videogiochi. A volte sta sul web, come Gamory. A volte sta dentro il gioco, come le modifiche a Mario Kart Wii.</p>
         <p>Il C++ lo sto imparando proprio lì: leggo il motore, cambio qualcosa, guardo cosa si rompe e me lo scrivo.</p>
       </div>
     </section>
 
-    <section id="contatti" class="split" aria-labelledby="t-contatti">
-      <h2 id="t-contatti">Contatti</h2>
-      <ul class="contacts">
-        <li><a href="https://github.com/ErSossiega">GitHub</a> <span>il mio codice pubblico</span></li>
-        <li><a href="https://discord.gg/vanzakartwii">Discord</a> <span>il server di VanzaKart</span></li>
-      </ul>
+    <section id="contatti" class="band" aria-labelledby="t-contatti">
+      <div>
+        <h2 id="t-contatti">Contatti</h2>
+        <p>Mi trovi nel server Discord di VanzaKart e su GitHub.</p>
+      </div>
+      <div class="buttons">
+        <a class="button" href="https://discord.gg/vanzakartwii">Entra su Discord</a>
+        <a class="button" href="https://github.com/ErSossiega">Apri GitHub</a>
+      </div>
     </section>
   </main>
 </body>
